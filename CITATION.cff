@@ -4,12 +4,12 @@ type: software
 title: "Edge Inference Benchmark: Time Series Foundation Models on Consumer GPUs"
 version: 1.0.0
 date-released: 2026-02-04
-url: "https://github.com/yourusername/edge_inference_benchmark"
-repository-code: "https://github.com/yourusername/edge_inference_benchmark"
+url: "https://github.com/rakaarao17/edge_inference_benchmark_release"
+repository-code: "https://github.com/rakaarao17/edge_inference_benchmark_release"
 license: MIT
 authors:
-  - family-names: "Author"
-    given-names: "Your Name"
+  - family-names: "Arasada"
+    given-names: "Rakesh"
     # orcid: "https://orcid.org/0000-0000-0000-0000"  # Add your ORCID if available
 keywords:
   - time-series
@@ -28,8 +28,8 @@ abstract: >-
 preferred-citation:
   type: article
   authors:
-    - family-names: "Author"
-      given-names: "Your Name"
+    - family-names: "Arasada"
+      given-names: "Rakesh"
   title: "Time Series Foundation Models on Consumer GPUs: A 6GB VRAM Benchmark"
   year: 2026
   journal: "Transactions on Machine Learning Research"

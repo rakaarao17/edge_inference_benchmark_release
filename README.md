@@ -3,7 +3,7 @@
 **Time Series Foundation Models on Consumer GPUs: A 6GB VRAM Benchmark**
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18477636.svg)](https://doi.org/10.5281/zenodo.18477636)
 
 A benchmark framework evaluating accuracy-efficiency tradeoffs of time series foundation models on consumer GPUs (6GB VRAM).
 
