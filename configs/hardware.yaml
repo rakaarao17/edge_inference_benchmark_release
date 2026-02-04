@@ -1,0 +1,32 @@
+# Hardware Configuration for Benchmark
+# Fill in your actual hardware specs
+
+hardware:
+  gpu:
+    name: "NVIDIA RTX 3050 Mobile"
+    vram_gb: 6
+    compute_capability: "8.6"
+    driver_version: "" # Fill after running nvidia-smi
+    cuda_version: "" # Fill after setup
+
+  cpu:
+    name: "" # Fill with your CPU model
+    cores: null # Physical cores
+    threads: null # Logical threads
+    base_clock_ghz: null
+
+  memory:
+    ram_gb: null # Total system RAM
+    type: "DDR4" # DDR4/DDR5
+    speed_mhz: null
+
+  storage:
+    type: "SSD" # SSD/HDD
+    model: ""
+
+# Benchmark settings
+benchmark:
+  warmup_runs: 3 # Discard first N predictions
+  evaluation_runs: 5 # Number of runs for statistical significance
+  memory_cleanup: true # Run gc + torch.cuda.empty_cache between models
+  log_level: "INFO"

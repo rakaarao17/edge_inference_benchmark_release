@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Edge Inference Benchmark: Time Series Foundation Models on Consumer GPUs"
+version: 1.0.0
+date-released: 2026-02-04
+url: "https://github.com/yourusername/edge_inference_benchmark"
+repository-code: "https://github.com/yourusername/edge_inference_benchmark"
+license: MIT
+authors:
+  - family-names: "Author"
+    given-names: "Your Name"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Add your ORCID if available
+keywords:
+  - time-series
+  - foundation-models
+  - edge-computing
+  - benchmarking
+  - machine-learning
+  - chronos
+  - moirai
+abstract: >-
+  A benchmark framework evaluating accuracy-efficiency tradeoffs 
+  of time series foundation models (Chronos, Moirai) on consumer 
+  GPUs with 6GB VRAM. Includes experiments across 4 datasets 
+  (ETTh1, Exchange, Traffic, Weather) and 8 models spanning 
+  statistical, tree-based, and foundation model paradigms.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Author"
+      given-names: "Your Name"
+  title: "Time Series Foundation Models on Consumer GPUs: A 6GB VRAM Benchmark"
+  year: 2026
+  journal: "Transactions on Machine Learning Research"

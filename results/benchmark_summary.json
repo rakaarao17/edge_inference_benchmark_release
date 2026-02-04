@@ -1,0 +1,114 @@
+{
+  "benchmark_summary": {
+    "title": "Time Series Foundation Models on Consumer GPUs: A 6GB VRAM Benchmark",
+    "hardware": "NVIDIA RTX 3050 Mobile (6GB VRAM)",
+    "horizon": 96,
+    "context_length": 512,
+    "evaluation_runs": 5
+  },
+  "etth1": {
+    "xgboost": {
+      "MAE": 2.44,
+      "RMSE": 3.37,
+      "sMAPE": 42.0,
+      "latency_ms": 60,
+      "vram_gb": 0
+    },
+    "arima": {
+      "MAE": 9.59,
+      "RMSE": 10.09,
+      "sMAPE": 95.3,
+      "latency_ms": 4,
+      "vram_gb": 0
+    },
+    "dlinear": {
+      "MAE": 5.35,
+      "RMSE": 7.69,
+      "sMAPE": 65.5,
+      "latency_ms": 52,
+      "vram_gb": 0.1
+    },
+    "patchtst": {
+      "MAE": 4.7,
+      "RMSE": 6.98,
+      "sMAPE": 63.1,
+      "latency_ms": 50,
+      "vram_gb": 0.5
+    },
+    "chronos_tiny": {
+      "MAE": 2.26,
+      "RMSE": 2.88,
+      "sMAPE": 45.0,
+      "latency_ms": 3398,
+      "vram_gb": 0.02
+    },
+    "chronos_mini": {
+      "MAE": 2.13,
+      "RMSE": 2.78,
+      "sMAPE": 42.8,
+      "latency_ms": 4149,
+      "vram_gb": 0.048
+    },
+    "chronos_small": {
+      "MAE": 2.1,
+      "RMSE": 2.82,
+      "sMAPE": 41.6,
+      "latency_ms": 3102,
+      "vram_gb": 0.109
+    },
+    "moirai_small": {
+      "MAE": 2.29,
+      "RMSE": 2.99,
+      "sMAPE": 49.6,
+      "latency_ms": 328,
+      "vram_gb": 0.052
+    }
+  },
+  "exchange": {
+    "xgboost": { "MAE": 0.035, "latency_ms": 48 },
+    "arima": { "MAE": 0.099, "latency_ms": 2 },
+    "dlinear": { "MAE": 0.017, "latency_ms": 53 },
+    "patchtst": { "MAE": 0.025, "latency_ms": 49 },
+    "chronos_mini": { "MAE": 0.049, "latency_ms": 3824 },
+    "moirai_small": { "MAE": 0.102, "latency_ms": 496 }
+  },
+  "traffic": {
+    "xgboost": { "MAE": 0.009, "latency_ms": 35 },
+    "arima": { "MAE": 0.009, "latency_ms": 2 },
+    "dlinear": { "MAE": 0.008, "latency_ms": 55 },
+    "patchtst": { "MAE": 0.007, "latency_ms": 50 },
+    "chronos_mini": { "MAE": 0.751, "latency_ms": 889 },
+    "moirai_small": { "MAE": 0.014, "latency_ms": 364 }
+  },
+  "weather": {
+    "xgboost": { "MAE": 0.015, "latency_ms": 27 },
+    "arima": { "MAE": 2.483, "latency_ms": 2 },
+    "dlinear": { "MAE": 0.872, "latency_ms": 36 },
+    "patchtst": { "MAE": 0.826, "latency_ms": 49 },
+    "chronos_mini": { "MAE": 0.039, "latency_ms": 879 },
+    "moirai_small": { "MAE": 0.00013, "latency_ms": 270 }
+  },
+  "coldstart_etth1": {
+    "description": "Performance with varying training data availability",
+    "full_history": {
+      "xgboost_mae": 2.76,
+      "chronos_mini_mae": 2.13,
+      "moirai_small_mae": 2.29
+    },
+    "limited_50pct": {
+      "xgboost_mae": 3.21,
+      "chronos_mini_mae": 2.13,
+      "moirai_small_mae": 2.29
+    },
+    "limited_10pct": {
+      "xgboost_mae": 8.43,
+      "chronos_mini_mae": 2.13,
+      "moirai_small_mae": 2.29
+    },
+    "limited_1pct": {
+      "xgboost_mae": 12.39,
+      "chronos_mini_mae": 2.13,
+      "moirai_small_mae": 2.29
+    }
+  }
+}

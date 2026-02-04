@@ -1,0 +1,85 @@
+# Dataset Configuration
+
+datasets:
+  etth1:
+    name: "ETTh1"
+    domain: "Energy"
+    frequency: "hourly"
+    freq_str: "1H"
+    num_series: 7
+    target_column: "OT"
+    feature_columns: ["HUFL", "HULL", "MUFL", "MULL", "LUFL", "LULL"]
+    description: "Electricity Transformer Temperature - Hourly dataset 1"
+    source: "https://github.com/zhouhaoyi/ETDataset"
+    why_included: "Standard benchmark in time series literature"
+    splits:
+      train_ratio: 0.6
+      val_ratio: 0.2
+      test_ratio: 0.2
+
+  traffic:
+    name: "Traffic"
+    domain: "Transport"
+    frequency: "hourly"
+    freq_str: "1H"
+    num_series: 862
+    target_column: null # All columns are targets
+    description: "Road occupancy rates from California Department of Transportation"
+    source: "https://archive.ics.uci.edu/dataset/204/pems+sf"
+    why_included: "High dimensionality stress test"
+    splits:
+      train_ratio: 0.6
+      val_ratio: 0.2
+      test_ratio: 0.2
+
+  weather:
+    name: "Weather"
+    domain: "Climate"
+    frequency: "10-min"
+    freq_str: "10T"
+    num_series: 21
+    target_column: "WetBulbCelsius"
+    description: "Weather data from Max Planck Biogeochemistry Institute"
+    source: "https://www.bgc-jena.mpg.de/wetter/"
+    why_included: "High frequency data challenge"
+    splits:
+      train_ratio: 0.6
+      val_ratio: 0.2
+      test_ratio: 0.2
+
+  exchange:
+    name: "Exchange"
+    domain: "Finance"
+    frequency: "daily"
+    freq_str: "1D"
+    num_series: 8
+    target_column: null # All columns are exchange rates
+    description: "Exchange rates of 8 countries vs USD"
+    source: "https://github.com/laiguokun/multivariate-time-series-data"
+    why_included: "Low frequency, high noise - challenging for all methods"
+    splits:
+      train_ratio: 0.6
+      val_ratio: 0.2
+      test_ratio: 0.2
+
+# Prediction horizons for evaluation
+horizons:
+  short: 24
+  medium: 48
+  long: 96
+
+# Default horizon to use
+default_horizon: 96
+
+# Cold-start experiment settings
+cold_start:
+  scenarios:
+    full_history:
+      train_ratio: 1.0
+      description: "100% training data available"
+    limited_history:
+      train_ratio: 0.1
+      description: "Only 10% training data available"
+    zero_shot:
+      train_ratio: 0.0
+      description: "No training data - pure zero-shot"

@@ -1,0 +1,72 @@
+# Model Configuration
+# All models to be benchmarked
+
+models:
+  baselines:
+    xgboost:
+      name: "XGBoost"
+      type: "tree-based"
+      params_approx: "~1M"
+      precision: "FP32"
+      device: "cpu"
+      expected_vram_gb: 0
+      config:
+        n_estimators: 100
+        max_depth: 6
+        learning_rate: 0.1
+        early_stopping_rounds: 10
+
+    arima:
+      name: "ARIMA"
+      type: "statistical"
+      params_approx: "-"
+      precision: "FP64"
+      device: "cpu"
+      expected_vram_gb: 0
+      config:
+        order: [1, 1, 1] # (p, d, q) - will be auto-tuned per series
+
+  foundation:
+    chronos_tiny:
+      name: "Chronos-Tiny"
+      huggingface_id: "amazon/chronos-t5-tiny"
+      params: "8M"
+      type: "foundation"
+      precision: "FP16"
+      device: "cuda"
+      expected_vram_gb: 1.0
+      context_length: 512
+      prediction_length: 64
+
+    chronos_mini:
+      name: "Chronos-Mini"
+      huggingface_id: "amazon/chronos-t5-mini"
+      params: "20M"
+      type: "foundation"
+      precision: "FP16"
+      device: "cuda"
+      expected_vram_gb: 2.0
+      context_length: 512
+      prediction_length: 64
+
+    chronos_small:
+      name: "Chronos-Small"
+      huggingface_id: "amazon/chronos-t5-small"
+      params: "46M"
+      type: "foundation"
+      precision: "FP16"
+      device: "cuda"
+      expected_vram_gb: 3.0
+      context_length: 512
+      prediction_length: 64
+
+    moirai_small:
+      name: "Moirai-Small"
+      huggingface_id: "Salesforce/moirai-1.0-R-small"
+      params: "14M"
+      type: "foundation"
+      precision: "FP16"
+      device: "cuda"
+      expected_vram_gb: 1.5
+      context_length: 512
+      prediction_length: 64
