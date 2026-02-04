@@ -10,7 +10,6 @@ license: MIT
 authors:
   - family-names: "Arasada"
     given-names: "Rakesh"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Add your ORCID if available
 keywords:
   - time-series
   - foundation-models
